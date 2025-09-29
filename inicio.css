@@ -1,0 +1,109 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f0eb;
+  color: #2e2e2e;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #3e3e3e;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav ul {
+  background-color: #2e7d32;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  margin: 0;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+.contenido-inicio {
+  padding: 40px;
+  text-align: center;
+}
+
+/* Imagen + texto compostaje en fila */
+.intro-contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap; /* para que en móvil se acomoden uno debajo del otro */
+  margin-bottom: 2rem;
+}
+
+.imagen-inicio {
+  width: 650px;
+  height: 550px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.texto {
+  max-width: 600px;
+  background: #afa7a73b;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: left;
+  margin: 0 auto 20px auto;
+}
+
+/* Contenedor para los dos bloques de texto lado a lado */
+.contenedor-textos {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+/* Imagen final centrada */
+.imagen-ciclo {
+  display: block;
+  margin: 0 auto;
+  max-width: 600px;
+  width: 100%;
+  height: auto;
+}
+
+/* Botón volver */
+.boton-container {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.boton-regresar {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #6d4c41;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.boton-regresar:hover {
+  background-color: #4e342e;
+}
+
